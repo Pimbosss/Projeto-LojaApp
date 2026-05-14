@@ -1,6 +1,6 @@
 # Projeto Loja App
 
-Aplicativo mobile desenvolvido com React Native e Expo Router.
+Aplicativo mobile básico desenvolvido com React Native e Expo Router.
 
 ## Tecnologias
 - React Native
